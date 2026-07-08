@@ -1,0 +1,16 @@
+id,dish,category,price,veg,ingredients,allergens,spicy
+D01,Paneer Butter Masala,Main Course,220,yes,paneer tomato butter cream spices,dairy,mild
+D02,Veg Biryani,Main Course,180,yes,basmati rice mixed vegetables spices,none,medium
+D03,Masala Dosa,South Indian,120,yes,rice lentil potato onion,none,mild
+D04,Chicken Curry,Main Course,260,no,chicken onion tomato spices,none,medium
+D05,Butter Chicken,Main Course,290,no,chicken butter cream tomato,dairy,mild
+D06,Veg Fried Rice,Chinese,150,yes,rice vegetables soy sauce,soy,medium
+D07,Chicken Fried Rice,Chinese,190,no,rice chicken egg soy sauce,egg soy,medium
+D08,Gulab Jamun,Dessert,80,yes,milk solids sugar flour,dairy gluten,none
+D09,Chocolate Brownie,Dessert,140,yes,flour chocolate butter egg,gluten dairy egg,none
+D10,Masala Chai,Beverage,40,yes,tea milk sugar spices,dairy,none
+D11,Fresh Lime Soda,Beverage,60,yes,lime soda sugar salt,none,none
+D12,Paneer Tikka,Starter,190,yes,paneer capsicum onion spices,dairy,medium
+D13,Chicken Tikka,Starter,230,no,chicken yogurt spices,dairy,medium
+D14,Veg Spring Roll,Starter,130,yes,cabbage carrot flour wrapper,gluten,mild
+D15,Plain Naan,Bread,40,yes,flour yeast salt,gluten,none
